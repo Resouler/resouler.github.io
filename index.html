@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Resouler — Turtle Simulacrum & Local AI</title>
+  <title>Resouler — Turtle Me a Coffee</title>
   <style>
     :root {
       --bg: #0d1317;
@@ -97,8 +97,8 @@
     }
     .presets {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
       margin-bottom: 16px;
     }
     .preset-btn {
@@ -108,7 +108,7 @@
       padding: 12px 6px;
       border-radius: 10px;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       cursor: pointer;
       transition: all 0.15s ease;
     }
@@ -117,12 +117,6 @@
       border-color: var(--emerald);
       background: rgba(46, 160, 67, 0.18);
       color: #ffffff;
-    }
-    .fx-tip {
-      margin-top: 10px;
-      font-size: 0.78rem;
-      color: var(--muted);
-      text-align: center;
     }
     .cta-btn {
       display: block;
@@ -139,6 +133,12 @@
     }
     .cta-btn:hover {
       background: var(--emerald-hover);
+    }
+    .fx-tip {
+      margin-top: 10px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: center;
     }
     .decree {
       margin-top: 16px;
@@ -161,16 +161,30 @@
 <body>
 
   <div class="banner-wrap">
-    <!-- Save your night-desk turtle bonsai image as turtle_banner.png in the same folder -->
     <img src="turtle_banner.png" alt="Turtle Bonsai & Pascal GPU" class="banner" />
   </div>
 
   <main class="container">
+    <section class="card">
+      <h1>Resouler <span class="badge">sm_61 // 8GB VRAM</span></h1>
+      <div class="roast">// Yes, this page literally only exists because Buy Me a Coffee has no dark mode.</div>
+
+      <p>
+        I spend my late nights tinkering with local AI setups, pushing older GPUs to see what they can actually pull off when you pair smart architecture with AI-assisted coding.
+      </p>
+      <p>
+        Right now, I'm experimenting with ways to make 27B ternary models (<code>Bonsai-2.5</code>) genuinely usable (and surprisingly capable) inside 8 GB of VRAM on legacy Pascal hardware. That includes building lightweight Go middleware (<code>paged_proxy</code>), context-window guards, and automated self-testing loops so everyday rigs don't get left behind by massive hardware requirements.
+      </p>
+      <p>
+        If any of these tools, configs, or experiments helped your local setup, or you just want to fuel the next 5 AM debugging session, buying a coffee is hugely appreciated!
+      </p>
+    </section>
+
     <aside class="card">
       <h2 class="support-title">Turtle Me a Coffee 🐢☕</h2>
       <p class="subtext">0% platform fee — processed directly via Stripe in EUR.</p>
 
-      <div class="presets" style="grid-template-columns: repeat(4, 1fr);">
+      <div class="presets">
         <button type="button" class="preset-btn active" data-cents="300" data-label="€3">1× ☕ €3</button>
         <button type="button" class="preset-btn" data-cents="900" data-label="€9">3× ☕ €9</button>
         <button type="button" class="preset-btn" data-cents="1500" data-label="€15">5× ☕ €15</button>
@@ -192,12 +206,13 @@
   </main>
 
   <footer>
-    Turtle Me a Coffee • Built in pure dark mode • <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+    Turtle Me a Coffee • Built in pure dark mode • <a href="https://github.com/Resouler" target="_blank" rel="noopener">GitHub</a>
   </footer>
 
   <script>
-    const baseStripeUrl = "https://buy.stripe.com/fZu28s4GI2GZeD72VbgMw00";
+    const baseStripeUrl = "https://buy.stripe.com/fZu28s4GI2GZeD72VbgMw00" + "fZu28s4GI2GZeD72VbgMw00";
     const cta = document.getElementById("stripe-cta");
+    cta.href = baseStripeUrl + "?prefilled_amount=300";
     document.querySelectorAll(".preset-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".preset-btn").forEach((b) => b.classList.remove("active"));
@@ -209,5 +224,6 @@
       });
     });
   </script>
-</body>
 
+</body>
+</html>
