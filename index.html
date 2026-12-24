@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resouler — Turtle Simulacrum & Local AI</title>
+  <style>
+    :root {
+      --bg: #0d1317;
+      --card: #141d23;
+      --border: #22303a;
+      --text: #e6edf3;
+      --muted: #8b9bb0;
+      --emerald: #2ea043;
+      --emerald-hover: #3fb950;
+      --amber: #d97706;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .banner-wrap {
+      width: 100%;
+      max-width: 1120px;
+      margin-top: 24px;
+      padding: 0 16px;
+    }
+    .banner {
+      width: 100%;
+      aspect-ratio: 21 / 9;
+      object-fit: cover;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+      display: block;
+    }
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      padding: 24px 16px 64px;
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 24px;
+    }
+    @media (max-width: 768px) {
+      .container { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      font-size: 1.45rem;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .badge {
+      font-size: 0.75rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      background: rgba(46, 160, 67, 0.15);
+      color: #56d364;
+      border: 1px solid rgba(46, 160, 67, 0.35);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .roast {
+      font-size: 0.85rem;
+      color: var(--amber);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      margin-bottom: 18px;
+    }
+    p {
+      color: #c9d1d9;
+      margin-bottom: 14px;
+      font-size: 0.96rem;
+    }
+    .support-title {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+    .subtext {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+    .presets {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .preset-btn {
+      background: #1b2730;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 12px 8px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-align: center;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+    .preset-btn:hover {
+      border-color: var(--emerald);
+      background: rgba(46, 160, 67, 0.12);
+    }
+    .cta-btn {
+      display: block;
+      width: 100%;
+      background: var(--emerald);
+      color: #ffffff;
+      text-align: center;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .cta-btn:hover {
+      background: var(--emerald-hover);
+    }
+    .decree {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    footer {
+      margin-top: auto;
+      padding: 20px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      text-align: center;
+    }
+    footer a { color: #56d364; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <div class="banner-wrap">
+    <!-- Save your night-desk turtle bonsai image as turtle_banner.png in the same folder -->
+    <img src="turtle_banner.png" alt="Turtle Bonsai & Pascal GPU" class="banner" />
+  </div>
+
+  <main class="container">
+    <section class="card">
+      <h1>Resouler <span class="badge">sm_61 // 8GB VRAM</span></h1>
+      <div class="roast">// Yes, this page literally only exists because Buy Me a Coffee has no dark mode.</div>
+
+      <p>
+        I spend my late nights tinkering with local AI setups, pushing older GPUs to see what they can actually pull off when you pair smart architecture with AI-assisted coding.
+      </p>
+      <p>
+        Right now, I'm experimenting with ways to make 27B ternary models (<code>Bonsai-2.5</code>) genuinely usable (and surprisingly capable) inside 8 GB of VRAM on legacy Pascal hardware. That includes building lightweight Go middleware (<code>paged_proxy</code>), context-window guards, and automated self-testing loops so everyday rigs don't get left behind by massive hardware requirements.
+      </p>
+      <p>
+        If any of these tools, configs, or experiments helped your local setup, or you just want to fuel the next 5 AM debugging session, buying a coffee is hugely appreciated!
+      </p>
+    </section>
+
+    <aside class="card">
+      <h2 class="support-title">Buy Resouler a coffee 🐢☕</h2>
+      <p class="subtext">0% platform fee — processed directly via Stripe in EUR.</p>
+
+      <div class="presets">
+        <a class="preset-btn" href="https://buy.stripe.com/fZu28s4GI2GZeD72VbgMw00?prefilled_amount=300" target="_blank" rel="noopener">1× ☕ €3</a>
+        <a class="preset-btn" href="https://buy.stripe.com/fZu28s4GI2GZeD72VbgMw00?prefilled_amount=900" target="_blank" rel="noopener">3× ☕ €9</a>
+        <a class="preset-btn" href="https://buy.stripe.com/fZu28s4GI2GZeD72VbgMw00?prefilled_amount=1500" target="_blank" rel="noopener">5× ☕ €15</a>
+      </div>
+
+      <a class="cta-btn" href="https://buy.stripe.com/fZu28s4GI2GZeD72VbgMw00" target="_blank" rel="noopener">
+        Support via Stripe (Custom EUR)
+      </a>
+
+      <div class="decree">
+        Your contribution has been officially approved by the Turtle Simulacrum. 🐢☕
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    Built in pure dark mode • <a href="https://github.com/Resouler" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+
+</body>
+</html>
